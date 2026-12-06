@@ -1,0 +1,1 @@
+Your AI agent hired three sub-agents, a dashboard, and a roadmap, yet still asks you to paste the error message yourself.
